@@ -1,0 +1,12 @@
+# Project folders to exclude
+chroma_db/
+face_db/
+identify-photo/
+photos/
+venv/
+
+# Python & secrets
+__pycache__/
+*.py[cod]
+.env
+*.sqlite3
